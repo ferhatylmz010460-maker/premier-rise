@@ -149,6 +149,7 @@ a {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .logo-mark {
@@ -181,7 +182,7 @@ a {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 26px;
 }
 
 .main-nav a {
@@ -272,7 +273,7 @@ a {
 /* Hero */
 .hero {
   position: relative;
-  min-height: 680px;
+  min-height: 670px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -299,16 +300,16 @@ a {
   inset: 0;
   background: linear-gradient(
     95deg,
-    rgba(9, 17, 30, 0.93) 0%,
-    rgba(9, 17, 30, 0.78) 52%,
-    rgba(9, 17, 30, 0.42) 100%
+    rgba(9, 17, 30, 0.94) 0%,
+    rgba(9, 17, 30, 0.8) 54%,
+    rgba(9, 17, 30, 0.44) 100%
   );
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
-  padding: 96px 0 64px;
+  padding: 92px 0 60px;
   max-width: 780px;
   margin-left: max(4%, calc((100% - 1220px) / 2));
 }
@@ -328,14 +329,14 @@ a {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  font-size: clamp(2.2rem, 4.4vw, 3.5rem);
   line-height: 1.08;
   margin: 20px 0 20px;
   letter-spacing: -0.02em;
 }
 
 .hero-desc {
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   color: #CBD5E1;
   max-width: 650px;
   margin: 0 0 32px;
@@ -351,7 +352,7 @@ a {
 .proof-bar {
   position: relative;
   z-index: 2;
-  background: rgba(9, 17, 30, 0.86);
+  background: rgba(9, 17, 30, 0.88);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--border-dark);
 }
@@ -375,7 +376,7 @@ a {
 
 .proof-val {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 700;
   color: var(--accent-amber);
 }
@@ -385,9 +386,51 @@ a {
   color: var(--text-light-muted);
 }
 
+/* Partners Strip */
+.partners-strip {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-light);
+  padding: 24px 0;
+}
+
+.partners-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  text-align: center;
+}
+
+.partners-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.partners-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.partner-pill {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text-dark);
+  background: var(--bg-light);
+  border: 1px solid var(--border-light);
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.02em;
+}
+
 /* Sections */
 .section {
-  padding: 88px 0;
+  padding: 84px 0;
 }
 
 .dark-section {
@@ -397,7 +440,7 @@ a {
 
 .section-header {
   max-width: 720px;
-  margin-bottom: 44px;
+  margin-bottom: 42px;
 }
 
 .section-eyebrow {
@@ -416,7 +459,7 @@ a {
 
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
   line-height: 1.15;
   margin: 0 0 14px;
   letter-spacing: -0.02em;
@@ -430,6 +473,96 @@ a {
 
 .dark-section .section-subtitle {
   color: var(--text-light-muted);
+}
+
+/* Three Integrated Business Pillars */
+.pillars-section {
+  background: var(--bg-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.three-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pillar-box {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 30px 26px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.pillar-box.featured {
+  background: var(--bg-dark);
+  color: var(--bg-white);
+  border-color: var(--accent-amber);
+}
+
+.pbox-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.pbox-num {
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent-amber);
+}
+
+.pbox-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--accent-emerald);
+}
+
+.pillar-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin: 0 0 10px;
+}
+
+.pillar-box p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.pillar-box.featured p {
+  color: #CBD5E1;
+}
+
+.pbox-list {
+  list-style: none;
+  padding: 16px 0 0;
+  margin: auto 0 0;
+  border-top: 1px solid var(--border-light);
+  display: grid;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.pillar-box.featured .pbox-list {
+  border-top-color: var(--border-dark);
+}
+
+.pbox-list li::before {
+  content: "▸ ";
+  color: var(--accent-amber);
+  font-weight: 700;
 }
 
 /* Capabilities Tabs */
@@ -732,6 +865,61 @@ a {
   color: var(--text-dark);
   padding-top: 14px;
   border-top: 1px solid var(--border-light);
+}
+
+/* Leadership Section */
+.leadership-section {
+  background: var(--bg-light);
+  border-top: 1px solid var(--border-light);
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.leader-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.leader-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-dark);
+  color: var(--accent-amber);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+.leader-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.leader-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+
+.leader-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
 }
 
 /* Corridor */
@@ -1151,9 +1339,11 @@ a {
   .contact-grid {
     grid-template-columns: 1fr;
   }
-  .lifecycle-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .three-pillars-grid {
+    grid-template-columns: 1fr;
   }
+  .leadership-grid,
+  .lifecycle-grid,
   .proof-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1161,6 +1351,7 @@ a {
 
 @media (max-width: 768px) {
   .projects-grid,
+  .leadership-grid,
   .lifecycle-grid,
   .form-row,
   .proof-grid {
